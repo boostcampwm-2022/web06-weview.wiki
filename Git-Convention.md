@@ -4,6 +4,9 @@
   - [Commit Message](#commit-message)
   - [Commit Title](#commit-title)
   - [Commit Unit](#commit-unit)
+- [Issue](#issue)
+  - [Issue Title](#issue-title)
+  - [Issue Contents](#issue-contents)
 - [Pull Request](#pull-request)
   - [Pull Request Title](#pull-request-title)
   - [Pull Request Contents](#pull-request-contents)
@@ -46,6 +49,38 @@
 - 커밋 메시지를 기준으로 작성
 - 하나의 커밋에는 하나의 작업단위만 작업
 - 한 커밋이 너무 많은 파일을 수정하는 것을 지양
+
+## Issue
+
+### Issue Title
+
+> [카테고리] Issue 제목
+
+```
+- 좋은 예시) [기능 추가] 인피니티 스크롤 구현 
+
+- 나쁜 예시) 데굴데굴 스크롤 🐞
+```
+
+### Issue Contents 
+
+```
+## 기능 추가/수정
+
+### 설명
+
+<!-- 간단한 설명을 작성합니다. -->
+
+### 🗒 체크리스트
+
+- [ ] 🔥 할 일 1
+- [ ] 🔥 할 일 2
+- [ ] 🔥 할 일 3
+
+### 참고자료
+
+참고할 정보나 링크를 작성합니다.
+```
 
 ## Pull Request
 
