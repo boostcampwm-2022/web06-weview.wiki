@@ -12,8 +12,8 @@
 |--------|---------------------------------|------------------|---------|---------------------------------------------------------|
 | id   | integer                | true              | 유저 식별자  | 1                                                       |
 | username   | string                | true              | 닉네임     | 태훈                                                 |
-| email   | string                | true              | 이메일     | "email.naver.com"                                       |
-| avatar_url   | string                | true              | 프로필 url | "https://avatars.githubusercontent.com/u/116425537?v=4" |
+| email   | string                | true              | 이메일     | email@naver.com                                       |
+| avatar_url   | string                | true              | 프로필 url | https://avatars.githubusercontent.com/u/116425537?v=4 |
 
 
 
