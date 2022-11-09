@@ -12,7 +12,7 @@
 ### 소스코드 동적 import
 
 - 조건부 동적 import
-<img width="692" alt="스크린샷 2022-11-06 오후 9 12 23" src="https://user-images.githubusercontent.com/83356118/200170008-4d747fba-0a9d-471b-8dce-f73027d0dcce.png">
+<img width="100%" alt="스크린샷 2022-11-06 오후 9 12 23" src="https://user-images.githubusercontent.com/83356118/200170008-4d747fba-0a9d-471b-8dce-f73027d0dcce.png">
 해당 화면에 필요한 코드만 Vite 서버에 요청하면 가져온다.
 
 ### tsc보다 빠른 ts -> js변환
