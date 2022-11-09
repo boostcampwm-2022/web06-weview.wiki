@@ -24,3 +24,6 @@
 - [공식문서 바로가기](https://vitejs-kr.github.io/guide/env-and-mode.html)
 - vite에서 접근 가능한 환경변수는 .env 에서 `VITE` 접두사를 가진다.
   - 예시: `VITE_SOME_KEY=123`
+
+## 3. Vite SCSS 설정 적용
+- [sass, scss 설정 공식문서](https://vitejs-kr.github.io/guide/features.html#css)
