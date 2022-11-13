@@ -27,3 +27,6 @@
 
 ## 3. Vite SCSS 설정 적용
 - [sass, scss 설정 공식문서](https://vitejs-kr.github.io/guide/features.html#css)
+
+## 4. Vite Cypress 환경 변수 공유 전처리
+- [cypress-vite 공식문서](https://github.com/mammadataei/cypress-vite)
