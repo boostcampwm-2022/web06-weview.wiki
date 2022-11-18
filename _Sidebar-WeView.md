@@ -1,9 +1,9 @@
 # WeView 👨‍👨‍👦‍👦
 
-## 🧾 주간 회고
+## 📑 주간 회고
 
 <details>
-<summary>1️⃣ 1주차 주간 회고</summary>
+<summary>📝 1주차 주간 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
@@ -16,7 +16,7 @@
 </details>
 
 <details>
-<summary>1️⃣ 2주차 주간 회고</summary>
+<summary>📝 2주차 주간 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 2 팀 회고록|🧾-WEEK-2-팀-회고록]]
@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary>1️⃣ 3주차 주간 회고</summary>
+<summary>📝 3주차 주간 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 3 팀 회고록|🧾-WEEK-3-팀-회고록]]
@@ -42,7 +42,7 @@
 </details>
 
 <details>
-<summary>1️⃣ 4주차 주간 회고</summary>
+<summary>📝 4주차 주간 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 4 팀 회고록|🧾-WEEK-4-팀-회고록]]
@@ -55,7 +55,7 @@
 </details>
 
 <details>
-<summary>1️⃣ 5주차 주간 회고</summary>
+<summary>📝 5주차 주간 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 5 팀 회고록|🧾-WEEK-5-팀-회고록]]
@@ -68,7 +68,7 @@
 </details>
 
 <details>
-<summary>1️⃣ 6주차 주간 회고</summary>
+<summary>📝 6주차 주간 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 6 팀 회고록|🧾-WEEK-6-팀-회고록]]
