@@ -1,5 +1,5 @@
-# 함께하는 코드리뷰 커뮤니티 WeView 👨‍👨‍👦‍👦
+# WeView 바로가기
 
-| | | |
-|-|-|-|
-| [Github](https://github.com/boostcampwm-2022/web06-WeView) | [Wiki Home](https://github.com/boostcampwm-2022/web06-WeView/wiki) | [Notion](/) |
+- [Github 저장소](https://github.com/boostcampwm-2022/web06-WeView)
+- [Github 위키](https://github.com/boostcampwm-2022/web06-WeView/wiki)
+- [프로젝트 소개 문서](/)
