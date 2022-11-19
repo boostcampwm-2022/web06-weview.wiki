@@ -1,5 +1,70 @@
 # WeView 👨‍👨‍👦‍👦
 
+## [[✨ 프로젝트 소개|Home]]
+
+## 📜 팀 규칙
+
+- [[그라운드 룰|Ground-Rule]]
+- [[Git 컨벤션|Git-Convention]]
+
+## 🗂 기술 스펙
+
+## ⛹🏻 주간 스프린트
+
+<details>
+<summary>1주차 스프린트</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 1 데일리 스크럼|🧾-WEEK-1-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>2주차 스프린트</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 2 데일리 스크럼|🧾-WEEK-2-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>3주차 스프린트</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 3 데일리 스크럼|🧾-WEEK-3-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>4주차 스프린트</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 4 데일리 스크럼|🧾-WEEK-4-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>5주차 스프린트</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 5 데일리 스크럼|🧾-WEEK-5-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>6주차 스프린트</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 6 데일리 스크럼|🧾-WEEK-6-데일리-스크럼]]
+
+</div>
+</details>
+
 ## 📑 주간 회고
 
 <details>
@@ -79,3 +144,5 @@
 
 </div>
 </details>
+
+## 💾 개발 기록
