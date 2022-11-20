@@ -10,6 +10,7 @@
 ## 🗂 기술 스펙
 
 - [API](https://restless-shadow-24869.postman.co/workspace/155a647d-e635-4ce3-ba2f-7067c98d518c/request/11109574-3e4daf90-a0cd-4c2f-80ce-f621b53a1e0c)
+- [[ER 다이어그램|ER-다이어그램]]
 
 ## ⛹🏻 주간 스프린트
 
