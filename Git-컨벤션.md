@@ -1,18 +1,4 @@
-## 목차
-
-- [Commit Convention](#commit-convention)
-  - [Commit Message](#commit-message)
-  - [Commit Title](#commit-title)
-  - [Commit Unit](#commit-unit)
-- [Issue](#issue)
-  - [Issue Title](#issue-title)
-  - [Issue Contents](#issue-contents)
-- [Pull Request](#pull-request)
-  - [Pull Request Title](#pull-request-title)
-  - [Pull Request Contents](#pull-request-contents)
-- [Branch](#branch)
-  - [Branch Role](#branch-role)
-  - [Git flow](#git-flow)
+# Git 컨벤션
 
 ## Commit Convention
 
