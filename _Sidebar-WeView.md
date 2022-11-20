@@ -27,6 +27,7 @@
 <div markdown="1">
 
 - [[🧾 WEEK 2 데일리 스크럼|🧾-WEEK-2-데일리-스크럼]]
+- [[WEEK 2 스프린트 계획|WEEK-2-스프린트-계획]]
 
 </div>
 </details>
