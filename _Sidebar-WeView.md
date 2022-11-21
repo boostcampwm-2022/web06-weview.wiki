@@ -156,3 +156,11 @@
 
 - [[Trouble Shooting|Trouble-Shooting]]
 - [[Git cz: 커밋 컨벤션 라이브러리|Git-CZ]]
+<details>
+<summary>💻 개발 블로그</summary>
+<div markdown="1">
+
+- [[포스트 명|포스트 링크 or 페이지 링크]]
+
+</div>
+</details>
