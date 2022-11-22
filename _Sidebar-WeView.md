@@ -21,7 +21,7 @@
 <summary>🗃 글 목록</summary>
 <div markdown="1">
 
-- [[코드 하이라이팅|https://github.com/boostcampwm-2022/web06-WeView/wiki/%EC%BD%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85https://github.com/boostcampwm-2022/web06-WeView/wiki/%EC%BD%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85]]
+- [[코드 하이라이팅|https://github.com/boostcampwm-2022/web06-WeView/wiki/%EC%BD%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85]]
 
 </div>
 </details>
