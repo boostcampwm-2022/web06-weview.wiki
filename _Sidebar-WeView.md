@@ -33,6 +33,7 @@
 <div markdown="1">
 
 - [[🧾 WEEK 1 데일리 스크럼|🧾-WEEK-1-데일리-스크럼]]
+- [[WEEK 1 멘토링 일지|WEEK-1-멘토링]]
 
 </div>
 </details>
