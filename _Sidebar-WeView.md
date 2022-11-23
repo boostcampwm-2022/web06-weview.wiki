@@ -22,6 +22,7 @@
 <div markdown="1">
 
 - [[코드 하이라이팅|https://github.com/boostcampwm-2022/web06-WeView/wiki/%EC%BD%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85]]
+- [[TDD를 하면서 배운 것들|https://foregoing-cream-122.notion.site/WeView-BE-2-NestJS-TypeORM-a20ee5e26b2c4f4ea1fb70fcceb2e16a]]
 
 </div>
 </details>
