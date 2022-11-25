@@ -13,4 +13,5 @@ VITE_API_MODE = "mock"
 4. 의존성 설치를 위해 `npm install`을 통해 모듈을 설치한다.
 5. `npm run dev` 명령어를 통해 터미널에 표시된 로컬 개발서버를 브라우저에서 구동하여 확인한다.<br/>
 (Vite의 기본 개발서버 주소는 [http://localhost:5173/](http://localhost:5173/)이다.)
-<img width="274" alt="정상 동작 시 화면" src="https://user-images.githubusercontent.com/83356118/203978758-5b978189-cf81-44b3-a72e-218771e70775.png">
+6. 정상 실행됐다면 터미널에 다음과 같은 화면을 확인할 수 있다.
+<img width="274" style="float:center;" alt="정상 동작 시 화면" src="https://user-images.githubusercontent.com/83356118/203978758-5b978189-cf81-44b3-a72e-218771e70775.png">
