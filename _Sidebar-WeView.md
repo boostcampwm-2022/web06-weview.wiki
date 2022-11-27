@@ -18,13 +18,43 @@
 ## [[💻 개발 블로그|💻-개발 블로그]]
 
 <details>
-<summary>🗃 글 목록</summary>
+<summary>2주차 Tech Post</summary>
 <div markdown="1">
 
 - [[코드 하이라이팅|https://github.com/boostcampwm-2022/web06-WeView/wiki/%EC%BD%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85]]
 - [[TDD를 하면서 배운 것들|https://foregoing-cream-122.notion.site/WeView-BE-2-NestJS-TypeORM-a20ee5e26b2c4f4ea1fb70fcceb2e16a]]
 - [[Github Wiki 100% 활용하기|https://velog.io/@shyuuuuni/Github-Wiki-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EA%B8%B0]]
 - [[Git Rebase를 사용한 브랜치 관리|https://grand-turnip-91b.notion.site/Git-Rebase-db3c9957155844f38f65b1db6162e56b]]
+
+</div>
+</details>
+
+<details>
+<summary>3주차 Tech Post</summary>
+<div markdown="1">
+
+- [[React 팝업과 소통하기|https://velog.io/@shyuuuuni/React-%ED%8C%9D%EC%97%85%EA%B3%BC-%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0]]
+
+</div>
+</details>
+
+<details>
+<summary>4주차 Tech Post</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>5주차 Tech Post</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>6주차 Tech Post</summary>
+<div markdown="1">
 
 </div>
 </details>
