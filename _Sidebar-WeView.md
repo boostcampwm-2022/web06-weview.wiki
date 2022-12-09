@@ -36,6 +36,8 @@
 <div markdown="1">
 
 - [[React 팝업과 소통하기|https://velog.io/@shyuuuuni/React-%ED%8C%9D%EC%97%85%EA%B3%BC-%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0]]
+- [git hooks 설정으로 팀 효율 높이기[|https://naamukim.tistory.com/18]]
+
 - [[NestJS에서 Swagger 데코레이터를 없애보자|https://wooserk.tistory.com/105]]
 
 </div>
