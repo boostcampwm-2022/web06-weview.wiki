@@ -27,7 +27,6 @@
 - [[TDD를 하면서 배운 것들|https://foregoing-cream-122.notion.site/WeView-BE-2-NestJS-TypeORM-a20ee5e26b2c4f4ea1fb70fcceb2e16a]]
 - [[Github Wiki 100% 활용하기|https://velog.io/@shyuuuuni/Github-Wiki-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EA%B8%B0]]
 - [[Git Rebase를 사용한 브랜치 관리|https://grand-turnip-91b.notion.site/Git-Rebase-db3c9957155844f38f65b1db6162e56b]]
-
 </div>
 </details>
 
@@ -38,6 +37,7 @@
 - [[React 팝업과 소통하기|https://velog.io/@shyuuuuni/React-%ED%8C%9D%EC%97%85%EA%B3%BC-%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0]]
 - [[git hooks 설정으로 팀 효율 높이기|https://naamukim.tistory.com/18]]
 - [[NestJS에서 Swagger 데코레이터를 없애보자|https://wooserk.tistory.com/105]]
+- [[데이터 무결성 지키기 With Event Subscriber|https://grand-turnip-91b.notion.site/soft-delete-DB-383bb104aae142c9b6e19c2f2ca9e536]]
 
 </div>
 </details>
@@ -45,6 +45,7 @@
 <details>
 <summary>4주차 Tech Post</summary>
 <div markdown="1">
+- [[실시간 인기 태그를 구현하기 위한 여정|https://grand-turnip-91b.notion.site/68d52030a60d499eb28bf8f726f7c1df]]
 
 </div>
 </details>
@@ -54,6 +55,7 @@
 <div markdown="1">
 
 - [[React useRef, ForwardRef 활용하기|https://velog.io/@shyuuuuni/React-useRef-ForwardRef-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0]]
+- [[역정규화를 사용한 성능 개선기|https://grand-turnip-91b.notion.site/7c514bd279004a9982e5e199d679d634]]
 
 </div>
 </details>
