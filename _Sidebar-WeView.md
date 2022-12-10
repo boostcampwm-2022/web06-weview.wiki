@@ -2,7 +2,7 @@
 
 ## [[✨ 프로젝트 소개|Home]]
 
-- [[개발 서버 실행|Client-개발-서버-구동-방법]]
+- [[로컬 구동 방법|https://github.com/boostcampwm-2022/web06-weview/wiki/%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99-%EB%B0%A9%EB%B2%95]]
 
 ## 📜 팀 규칙
 
