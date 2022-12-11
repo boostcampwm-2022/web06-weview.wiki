@@ -46,6 +46,7 @@
 <summary>4주차 Tech Post</summary>
 <div markdown="1">
 
+- [무한 스크롤 적용 일기 (TanStack Query, Intersection Observer)](https://velog.io/@shyuuuuni/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EA%B8%B0)
 - [[실시간 인기 태그를 구현하기 위한 여정|https://grand-turnip-91b.notion.site/68d52030a60d499eb28bf8f726f7c1df]]
 
 </div>
