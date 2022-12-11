@@ -1,3 +1,5 @@
+> Blog: https://velog.io/@shyuuuuni/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%EC%9B%B9%E3%83%BB%EB%AA%A8%EB%B0%94%EC%9D%BC-7%EA%B8%B0-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0
+
 # 좋았던 점
 
 - 지난주 팀 회고에서 코드리뷰를 제대로 하지 않았다고 느꼈는데, 이번주에는 꼼꼼하게 잘 했던 것 같다.
