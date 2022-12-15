@@ -48,6 +48,7 @@
 <div markdown="1">
 
 - [무한 스크롤 적용 일기 (TanStack Query, Intersection Observer)](https://velog.io/@shyuuuuni/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%A0%81%EC%9A%A9-%EC%9D%BC%EA%B8%B0)
+- [[깃허브 액션과 슬랙을 연동시켜보자|https://wooserk.tistory.com/106]]
 - [[실시간 인기 태그를 구현하기 위한 여정|https://grand-turnip-91b.notion.site/68d52030a60d499eb28bf8f726f7c1df]]
 
 </div>
@@ -58,6 +59,8 @@
 <div markdown="1">
 
 - [[React useRef, ForwardRef 활용하기|https://velog.io/@shyuuuuni/React-useRef-ForwardRef-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0]]
+- [[깃허브 액션의 중복 코드를 없애보자|https://wooserk.tistory.com/107]]
+- [[깃허브 액션 캐시로 node 빌드 속도를 높여보자|https://wooserk.tistory.com/108]]
 - [[역정규화를 사용한 성능 개선기|https://grand-turnip-91b.notion.site/7c514bd279004a9982e5e199d679d634]]
 
 </div>
