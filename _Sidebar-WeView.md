@@ -26,7 +26,6 @@
 - [[코드 하이라이팅|https://github.com/boostcampwm-2022/web06-WeView/wiki/%EC%BD%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85]]
 - [[TDD를 하면서 배운 것들|https://foregoing-cream-122.notion.site/WeView-BE-2-NestJS-TypeORM-a20ee5e26b2c4f4ea1fb70fcceb2e16a]]
 - [[Github Wiki 100% 활용하기|https://velog.io/@shyuuuuni/Github-Wiki-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EA%B8%B0]]
-- [클라이언트에서 API 테스트를, MSW.js 도입기](https://velog.io/@shyuuuuni/%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90%EC%84%9C-API-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-MSW.js-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [[Git Rebase를 사용한 브랜치 관리|https://grand-turnip-91b.notion.site/Git-Rebase-db3c9957155844f38f65b1db6162e56b]]
 </div>
 </details>
@@ -70,6 +69,7 @@
 <summary>6주차 Tech Post</summary>
 <div markdown="1">
 
+- [클라이언트에서 API 테스트를, MSW.js 도입기](https://velog.io/@shyuuuuni/%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90%EC%84%9C-API-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-MSW.js-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [[어디 가서 내가 깃허브 액션 만들었다고 말하지 마라~|https://wooserk.tistory.com/109]]
 
 </div>
