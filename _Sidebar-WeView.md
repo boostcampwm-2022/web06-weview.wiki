@@ -70,6 +70,8 @@
 <summary>6주차 Tech Post</summary>
 <div markdown="1">
 
+- [[어디 가서 내가 깃허브 액션 만들었다고 말하지 마라~|https://wooserk.tistory.com/109]]
+
 </div>
 </details>
 
