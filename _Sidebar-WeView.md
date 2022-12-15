@@ -9,11 +9,9 @@
 
 ## 💾 개발 기록
 
-- [API 목록](https://restless-shadow-24869.postman.co/workspace/155a647d-e635-4ce3-ba2f-7067c98d518c/request/11109574-3e4daf90-a0cd-4c2f-80ce-f621b53a1e0c)
-- [[ER 다이어그램|ER-다이어그램]]
-- [[환경변수|환경변수]]
-- [[FE 기술 스펙|FE-기술-스펙]]
-- [[BE 기술 스펙|BE-기술-스펙]]
+- [APIs](https://restless-shadow-24869.postman.co/workspace/155a647d-e635-4ce3-ba2f-7067c98d518c/request/11109574-3e4daf90-a0cd-4c2f-80ce-f621b53a1e0c)
+- [[ER Diagram|ER-다이어그램]]
+- [[Environment Variables|환경변수]]
 
 ## [[💻 개발 블로그|💻-개발 블로그]]
 
