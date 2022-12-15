@@ -2,16 +2,14 @@
 
 ## [[✨ 프로젝트 소개|Home]]
 
-- [[사용 가이드|https://github.com/boostcampwm-2022/web06-weview/wiki/%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99-%EB%B0%A9%EB%B2%95]]
+- [[💡 사용 설명서|사용 설명서]]
+- [[🗂 기술 스펙|🗂-기술-스펙]]
+- [[🔦 설치 가이드|설치 가이드]]
+- [[📜 협업 가이드|📜-협업-가이드]]
 
-## 📜 팀 규칙
+## 💾 개발 기록
 
-- [[그라운드 룰|그라운드-룰]]
-- [[Git 컨벤션|Git-컨벤션]]
-
-## 🗂 기술 스펙
-
-- [API](https://restless-shadow-24869.postman.co/workspace/155a647d-e635-4ce3-ba2f-7067c98d518c/request/11109574-3e4daf90-a0cd-4c2f-80ce-f621b53a1e0c)
+- [API 목록](https://restless-shadow-24869.postman.co/workspace/155a647d-e635-4ce3-ba2f-7067c98d518c/request/11109574-3e4daf90-a0cd-4c2f-80ce-f621b53a1e0c)
 - [[ER 다이어그램|ER-다이어그램]]
 - [[환경변수|환경변수]]
 - [[FE 기술 스펙|FE-기술-스펙]]
@@ -219,9 +217,5 @@
 </div>
 </details>
 
-## 💾 개발 기록
-
-- [[Trouble Shooting|Trouble-Shooting]]
-- [[Git cz: 커밋 컨벤션 라이브러리|Git-CZ]]
 
 
