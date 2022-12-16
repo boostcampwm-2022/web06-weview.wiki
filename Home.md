@@ -13,3 +13,28 @@
 
 > 자세한 기능은 [weview.club](https://weview.club) 링크에 접속해서 사용하시거나, [사용 설명서](https://github.com/boostcampwm-2022/web06-weview/wiki/%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
 
+# 김가네 팀원을 소개할게요.
+
+## 김승현
+
+| 	| |
+|---	                        |---	|
+| <img src="https://user-images.githubusercontent.com/63703962/207867345-f2d94131-e684-4b47-84eb-7b144a6b1c58.jpeg" width="100px" /> 	                |   안녕하세요, 배짱개미 개발자 김승현입니다.<br/><br/>☕️ 커피와 예쁜 코드를 좋아합니다.	|
+
+## 김우석
+
+| 	| |
+|---	                        |---	|
+| <img src="https://user-images.githubusercontent.com/63703962/207867430-4ebe7c6d-422a-4d5a-b117-486ba88a5470.jpg" width="100px" /> 	                |   깨발자(개발자를 위한 개발자)	|
+
+## 김지원
+
+| 	| |
+|---	                        |---	|
+| <img src="https://user-images.githubusercontent.com/83356118/200754523-34460cee-2c24-43e1-ae22-1dc006556caa.png" width="100px" /> 	                |   나무꾼	|
+
+## 김태훈
+
+| 	| |
+|---	                        |---	|
+| <img src="https://user-images.githubusercontent.com/63703962/207911555-4eeefedf-7682-48d5-9703-618409008a9b.jpeg" width="100px" /> 	                |   taehoon	|
