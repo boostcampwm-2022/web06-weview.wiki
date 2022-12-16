@@ -13,7 +13,7 @@
 
 > 자세한 기능은 [weview.club](https://weview.club) 링크에 접속해서 사용하시거나, [사용 설명서](https://github.com/boostcampwm-2022/web06-weview/wiki/%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
 
-# 김가네 팀원을 소개할게요.
+# 김가네 팀원들을 소개할게요.
 
 |                                                          |                                                                                                                                       |                                                                                     |
 |:--------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------:|
@@ -21,3 +21,11 @@
 |     김우석<br/>[WOOSERK](https://github.com/WOOSERK)     |   <img src="https://user-images.githubusercontent.com/63703962/207867430-4ebe7c6d-422a-4d5a-b117-486ba88a5470.jpg" width="100px" />   |                                   wooserk details                                   |
 |    김지원<br/>[NaamuKim](https://github.com/NaamuKim)    |  <img src="https://user-images.githubusercontent.com/83356118/200754523-34460cee-2c24-43e1-ae22-1dc006556caa.png" width=100 alt="_">  |                                   namukim details                                   |
 | 김태훈<br/>[taehoon1229](https://github.com/taehoon1229) | <img src="https://user-images.githubusercontent.com/63703962/207911555-4eeefedf-7682-48d5-9703-618409008a9b.jpeg" width=100 alt="_"/> |                                       taehoon                                       |
+
+# 프로젝트는 어떻게 진행했나요?
+
+- 프로젝트 전체 과정을 `GitHub` 내에서 관리하려고 노력했어요.
+  - [GitHub](https://github.com/boostcampwm-2022/web06-weview), [GitHub Wiki](https://github.com/boostcampwm-2022/web06-weview/wiki), [GitHub Projects](https://github.com/orgs/boostcampwm-2022/projects/14/views/20), [GitHub Actions](https://github.com/boostcampwm-2022/web06-weview/actions)
+- 협업을 **잘** 하려고 노력했어요.
+  - 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 등 최대한 자세히 규칙을 정했어요.
+  - 협업을 위한 툴을 적용했어요. 관련 문서 : [[📜 협업 가이드|📜-협업-가이드]], [[git hooks 설정으로 팀 효율 높이기|https://naamukim.tistory.com/18]]
