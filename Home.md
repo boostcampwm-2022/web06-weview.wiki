@@ -15,11 +15,9 @@
 
 # 김가네 팀원을 소개할게요.
 
-## 김승현
-
-| 	| |
-|---	                        |---	|
-| <img src="https://user-images.githubusercontent.com/63703962/207867345-f2d94131-e684-4b47-84eb-7b144a6b1c58.jpeg" width="100px" /> 	                |   안녕하세요, 배짱개미 개발자 김승현입니다.<br/><br/>☕️ 커피와 예쁜 코드를 좋아합니다.	|
+|  | 	| |
+|--|---	                        |---	|
+| 김승현<br/>[shyuuuuni](https://github.com/shyuuuuni) | <img src="https://user-images.githubusercontent.com/63703962/207867345-f2d94131-e684-4b47-84eb-7b144a6b1c58.jpeg" width="100px" /> 	                |   안녕하세요, 배짱개미 개발자 김승현입니다.<br/><br/>☕️ 커피와 예쁜 코드를 좋아합니다.	|
 
 ## 김우석
 
