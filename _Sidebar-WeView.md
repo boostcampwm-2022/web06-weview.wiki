@@ -56,7 +56,7 @@
 - [[React useRef, ForwardRef 활용하기|https://velog.io/@shyuuuuni/React-useRef-ForwardRef-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0]]
 - [[깃허브 액션의 중복 코드를 없애보자|https://wooserk.tistory.com/107]]
 - [[깃허브 액션 캐시로 node 빌드 속도를 높여보자|https://wooserk.tistory.com/108]]
-- [[역정규화를 사용한 성능 개선기|https://grand-turnip-91b.notion.site/7c514bd279004a9982e5e199d679d634]]
+- [[엘라스틱 서치 도입 배경|https://grand-turnip-91b.notion.site/7c514bd279004a9982e5e199d679d634]]
 
 </div>
 </details>
